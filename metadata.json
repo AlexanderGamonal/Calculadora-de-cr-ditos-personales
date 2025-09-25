@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Créditos Personales Perú",
+  "description": "Una aplicación web para calcular créditos personales en Perú usando el sistema francés, con funcionalidades avanzadas de amortización y simulaciones de pagos extras para visualizar ahorros.",
+  "requestFramePermissions": []
+}
